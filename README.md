@@ -1,7 +1,10 @@
-</style></head><body>
+<img width="863" height="241" alt="image" src="https://github.com/user-attachments/assets/52d38e4b-1d43-48e6-85e4-0b1937f4b435" />
+
 <header><div class="in">
 <svg viewBox="0 0 128 128" aria-hidden="true"><rect x="1" y="1" width="126" height="126" rx="28" fill="#14161c"/><rect x="24" y="52" width="10" height="24" rx="5" fill="#ffb03b"/><rect x="42" y="36" width="10" height="56" rx="5" fill="#ffb03b"/><rect x="60" y="20" width="10" height="88" rx="5" fill="#ffb03b"/><rect x="78" y="42" width="10" height="44" rx="5" fill="#ffb03b"/><rect x="96" y="54" width="10" height="20" rx="5" fill="#ffb03b"/></svg>
 <div><h1>Privacy policy for Voxling</h1><p>Published by SunDancer. Last updated 26 December 2026.</p></div>
+<img width="1920" height="1080" alt="Screenshot 1 - Main window" src="https://github.com/user-attachments/assets/a5ba5823-1df9-42b5-b4c0-e9227b06ef48" />
+
 </div></header>
 <main class="in">
 <p class="lead">Voxling changes your voice on your own PC. It does not record it, save it or send it over the internet.</p>
