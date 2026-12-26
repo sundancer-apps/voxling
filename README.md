@@ -1,8 +1,3 @@
-<!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8">
-<title>Voxling privacy policy</title>
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<style>
 :root{color-scheme:light dark;--bg:light-dark(#fff,#14181c);--ink:light-dark(#1d2329,#f0f0f0);--line:light-dark(#d9dcdf,#363d44);--link:light-dark(#0b62a8,#7cc0f2)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
