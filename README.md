@@ -1,4 +1,3 @@
-[index.html](https://github.com/user-attachments/files/36869903/index.html)
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <title>Voxling privacy policy</title>
